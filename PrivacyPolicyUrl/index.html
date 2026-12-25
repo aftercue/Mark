@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy | Aftercue: Reel Talk</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #f9faff;
+        color: #152038;
+        font: 17px/1.68 system-ui, sans-serif;
+      }
+      main {
+        margin: auto;
+        max-width: 1200px;
+        display: grid;
+        grid-template-columns: 35% minmax(0, 1fr);
+        gap: 7%;
+        padding: 44px 4%;
+      }
+      header {
+        position: sticky;
+        top: 36px;
+        align-self: start;
+        border-radius: 36px 36px 36px 4px;
+        padding: clamp(22px, 3vw, 44px);
+        background: radial-gradient(circle at 94% 7%, #fff9cf, transparent 35%), linear-gradient(145deg, #bff7ff, #e7e2ff 62%, #ffdbef);
+      }
+      .brand, h1, h2 { font-family: ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif; font-weight: 850; line-height: 1.12; }
+      .brand { display: flex; align-items: center; gap: 8px; font-size: 1.5rem; }
+      img { width: 58px; }
+      h1 { margin: 48px 0 20px; font-size: clamp(2.25rem, 4vw, 3.65rem); letter-spacing: -.05em; }
+      h2 { margin: 0; font-size: 1.45rem; letter-spacing: -.025em; }
+      p { margin: 14px 0 0; }
+      small { display: block; margin-top: 32px; font-size: .85rem; }
+      article { counter-reset: scene; }
+      section { position: relative; padding: 30px 0 30px 58px; border-bottom: 1px solid #d6dbe8; counter-increment: scene; }
+      section::before {
+        content: counter(scene, decimal-leading-zero);
+        position: absolute;
+        left: 0;
+        top: 28px;
+        background: #172239;
+        color: #dcff49;
+        font: 700 14px/30px ui-monospace, monospace;
+        text-align: center;
+        width: 40px;
+        border-radius: 14px 14px 14px 2px;
+      }
+      footer { padding: 32px 0; }
+      a { color: #403399; text-underline-offset: 4px; overflow-wrap: anywhere; }
+      a:focus-visible { outline: 3px solid #3154cb; outline-offset: 4px; }
+      @media (max-width: 850px), (max-height: 680px) {
+        main { display: block; max-width: 740px; padding: 16px; }
+        header { position: static; }
+        h1 { margin-top: 22px; }
+        section { padding: 28px 4px; }
+        section::before { top: 27px; }
+        h2 { padding-left: 50px; line-height: 1.3; }
+        footer h2 { padding: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">
+          <img alt="" src="../logo.png">
+          Aftercue
+        </div>
+        <h1>Privacy Policy</h1>
+        <p>Your watch history, bookmarks and saved conversations are stored on this device. You can explore Aftercue without creating an account.</p>
+        <small>Updated December 25, 2026</small>
+      </header>
+      <article aria-label="Privacy Policy">
+        <section>
+          <h2>Opening Aftercue</h2>
+          <p>On first launch, Aftercue opens Home. On later visits, it reads your display name, preferences and library from local app storage. Anyone who can open the app on your device can see those records. There is no public profile or account sync.</p>
+          <p>Home is the starting point for browsing. The Me tab brings together your profile, journal, viewing records, wallet and reminders; its gear button opens Settings. The sections below describe the controls within each feature.</p>
+        </section>
+        <section>
+          <h2>Finding a series</h2>
+          <p>From Home or Discover, open Search, type a series, actor or character name, and select a result. The app matches your text against its catalog on the device. It does not save a search history.</p>
+          <p>In Discover, choose All, Comedy or Sci-Fi, browse Latest, Most Watched or See All, and select a cover. Your ranking uses time watched on this device.</p>
+        </section>
+        <section>
+          <h2>Episodes and progress</h2>
+          <p>On Home, tap Watch now or Resume, or find a title in Continue Watching and tap Resume. Alternatively, open a series in Discover, open Episodes, and select an episode number. The player uses the episode number, position, duration, date and viewed intervals to resume playback and determine when a story becomes available. Next Episode and Replay also update progress.</p>
+          <p>To change the local Autoplay preference, open Me, tap the Settings gear, and select Autoplay. Videos stream from Google Firebase Hosting. The host receives the requested media address, your IP address and connection details needed to deliver it. At launch, the app also requests an episode-address catalog from Firebase Hosting. Streaming and catalog requests leave your device; your local journal, avatar and voice note are not included in them.</p>
+        </section>
+        <section>
+          <h2>Bookmarks and history</h2>
+          <p>Open a series from Home or Discover and tap Bookmark to add or remove it. In My List, select a cover to return to the series, or use Remove to delete its bookmark. This does not erase progress.</p>
+          <p>In Me, open Watch History, tap Clear History, and confirm with Clear to remove the list of recent episodes and resume positions. Cancel leaves them unchanged. This also clears accumulated viewing time and per-episode saved positions and viewed fractions, and cancels the continue-watching reminder. Separate completion records, saved series, journal notes, unlocks, choices and your Bonds balance are not removed by this action.</p>
+        </section>
+        <section>
+          <h2>Reel Talk</h2>
+          <p>Watch at least 90% of the first episode or clip and reach the end. Tap Chat, or open Inbox using the envelope on Home and choose a character. The app records whether you opened it, the topic and the reply you selected. Topics opens other scripted exchanges. To revisit unlocked entries, open Unlocked Stories in Me and choose All, Topics or Replies.</p>
+          <p>Cloudflare Workers delivers scripted prompts and replies. Requests contain the character, topic and selected option numbers where applicable. Cloudflare receives your IP address and request details. A local script is available if a request fails. These requests retrieve predefined dialogue; they do not transmit your profile photo, voice recording or journal text. Your choices are not delivered to actors or other viewers, and the conversation is not a live exchange with a person.</p>
+        </section>
+        <section>
+          <h2>Cheers and Bonds</h2>
+          <p>Open Video Game High School, tap Cheer the Cast, choose a performer, select a free or paid cheer, and confirm any Bond charge. The Cheers Sent page in Me shows the performer, role, series, episode when applicable and time. This record stays on your device.</p>
+          <p>In Me, open Get Bonds, choose a pack, and tap Continue to view the selected offer. Apple handles payment through StoreKit. We store the verified transaction ID and the balance change on this device to prevent duplicate delivery. We do not receive your card details. Get Bonds is also available from the insufficient balance alert.</p>
+          <p>The Bonds History page in Me shows the item, time, amount and balance. Local unlock records prevent a second deduction for an owned item.</p>
+        </section>
+        <section>
+          <h2>Profile, photos and voice</h2>
+          <p>Tap your avatar or name in Me to open Edit Profile, or choose Edit Profile in Settings. Change Display name and tap Save to store up to 26 characters locally.</p>
+          <p>Take Photo requests Camera permission so you can take and accept an avatar picture. Photo Library requests access for selecting an existing image. Save applies the selected picture; Use Default followed by Save removes the custom avatar. Cancelling image selection leaves the saved avatar unchanged.</p>
+          <p>Voice Note, available in Me, provides Record Voice, Stop Recording and Play Voice. Recording requests Microphone permission and saves audio on this device. A new recording replaces the previous one. The recording controls in Edit Profile use the same file and save independently of the profile Save button.</p>
+          <p>Delete Voice asks you to confirm with Delete before removing the recording; Cancel keeps it. Your name and photo remain unchanged. Photos and audio are not uploaded or sent to characters, performers or other users.</p>
+          <p>Camera, Photos and Microphone permissions can be managed in iOS Settings for Aftercue. Declining access prevents the corresponding capture or selection action without preventing ordinary browsing. iOS may also ask about wireless data access on first launch.</p>
+        </section>
+        <section>
+          <h2>Reading the legal pages</h2>
+          <p>Privacy Policy and Terms of Use in Settings open in your default external browser at https://aftercue.github.io/Mark/PrivacyPolicyUrl/ and https://aftercue.github.io/Mark/SupportUrl/, respectively. GitHub Pages receives the page request, IP address and browser connection information. Your browser controls its own history and website storage. These pages contain no analytics scripts or advertising cookies.</p>
+        </section>
+        <section>
+          <h2>Viewing Journal and sharing</h2>
+          <p>Viewing Journal in Me holds your personal episode notes. Choose Write a note when the journal is empty, or New note otherwise, select a Mood, enter up to 800 characters, and tap Save note. Write a journal note on an episode ending also opens the editor. Each saved entry contains its text, mood, series, episode, date, local identifier and pinned status.</p>
+          <p>Search notes and the series filters work locally. Open an entry to edit it, then use Save note to keep your changes. Pin or unpin changes its placement. Delete asks for confirmation before permanently removing the entry; Cancel leaves it intact. Unsaved text changes are not retained.</p>
+          <p>Share notes prepares all saved entries for the iOS share sheet, including dates, series, episodes, moods and text, even when the list is filtered. Opening the sheet alone sends nothing. Selecting a destination shares the export under that app’s or recipient’s privacy practices. Deleting an entry later does not erase copies already shared.</p>
+        </section>
+        <section>
+          <h2>Viewing statistics and library tools</h2>
+          <p>Me includes Continue Watching, Up Next, Watch Stats, Watch Calendar and Activity. Continue Watching resumes a title at its saved position; Up Next suggests episodes using completion records. Selecting an episode starts a request to the streaming host.</p>
+          <p>Watch Stats summarizes activity from this installation. Open calendar shows viewing dates and offers playback from listed titles; Open ranking orders titles by local viewing information. Watch Calendar is also directly available in Me. These features do not access your system Calendar or publish a viewer leaderboard.</p>
+          <p>Activity combines local playback, notes, cheers and saved-series records. Selecting an entry returns to the associated feature. The feed is not published to other viewers.</p>
+          <p>Library Tools groups shortcuts to the features described above, including saved series, unlocked stories, reminders and voice notes. Notes to write finds watched episodes without a journal entry. Profile checklist checks for a name, avatar and voice file. Unlock progress, Cheer summary and History detail read their respective local records; Library snapshot brings those summaries together without uploading them.</p>
+          <p>Studios and Genre facts in Library Tools, and Film Credits in Me, display catalog information. Series facts and episode recaps may also show local progress. In Playback help, Current speed changes the saved playback rate; Playback Speed in Settings controls the same preference.</p>
+        </section>
+        <section>
+          <h2>Notifications and reminders</h2>
+          <p>Reminders is available directly in Me and within Settings. Refresh scheduled items reads pending notifications from iOS. Schedule ready reminders uses unfinished viewing and unread-story status to schedule local alerts. Clear scheduled reminders removes pending alerts; Turn off reminders also disables the in-app preference.</p>
+          <p>Turn on reminders opens Settings. Story Notifications requests system permission if you have not already made a choice; iOS may also present that request during first launch. After a denial, permission must be changed in iOS Settings, under Notifications for Aftercue. Notification previews can reveal a series or character on the lock screen and are controlled by your system preview settings.</p>
+          <p>When permission is granted, the app registers with Apple’s notification service but does not forward the returned registration identifier to an Aftercue server. The reminders described here are scheduled locally. Disabling them leaves viewing history and Inbox available.</p>
+        </section>
+        <section>
+          <h2>Third-party services and network data</h2>
+          <p>Google Firebase Hosting delivers the episode catalog and video files; Cloudflare Workers serves scripted character dialogue; Apple handles purchase processing and system notification registration; GitHub Pages serves these legal pages in your browser. These third-party providers receive the requests needed to perform their respective services, including network addresses and technical connection information. They may operate infrastructure outside your country and retain service or security logs under their own policies.</p>
+          <p>Aftercue does not attach your journal, avatar, voice note or display name to media or scripted-dialogue requests. Apple purchase verification supplies purchase information to the app, including the product and transaction identifiers needed to add Bonds once. Your payment credentials remain with Apple and its payment providers. We do not use an advertising identifier, include advertising analytics in these pages, or sell your personal information.</p>
+          <p>If you choose to share journal text or email us, the destination you choose receives that content. We may disclose correspondence where required by a valid legal obligation or where necessary to address fraud or protect legal rights. This does not provide us with remote access to records kept only on your phone.</p>
+        </section>
+        <section>
+          <h2>Retention, security and your choices</h2>
+          <p>Local profile information, notes, bookmarks, progress, choices, purchase records and Bonds remain in app storage until replaced, deleted through an available control, or removed with the installation. There is no account-based library synchronization or remote account-deletion screen. Clearing history is not a complete data reset. To remove the installation and its app data, open iOS Settings, select General, open iPhone Storage, select Aftercue, and tap Delete App; Offload App may retain documents and data.</p>
+          <p>Device or cloud backups and copies exported to other apps may continue to exist under their respective settings. Deleting Aftercue does not delete Apple purchase records, hosting-provider logs or correspondence you have sent. It can also remove an unused Bonds balance and local unlocks, so review those consequences before deletion.</p>
+          <p>Network endpoints use HTTPS, and local data is held in the app’s storage under iOS protections. No storage or transmission method guarantees absolute security. Protect access to your device and avoid including sensitive information about yourself or others in notes you plan to share.</p>
+          <p>Depending on applicable law, you may be entitled to request access, correction, deletion or restriction of personal information we hold. Contact us with enough detail to identify the relevant correspondence; we may ask for proportionate verification. We cannot access or remotely change data held only on your device. If you believe your request remains unresolved, you may contact the relevant privacy authority. Do not send passwords, full payment details or unnecessary identity documents.</p>
+        </section>
+        <section>
+          <h2>Younger users and policy updates</h2>
+          <p>Aftercue is an entertainment app. Review the App Store age rating and applicable parental controls before use. We do not ask users to submit a birth date or build a public child profile. If a child has sent us personal information through correspondence, a parent or guardian may contact us to request its removal, subject to applicable obligations.</p>
+          <p>We update this policy when functionality or data practices change and show the revision date above. The current policy remains available in Settings. Where a change requires permission, the relevant permission must be obtained before the changed use occurs.</p>
+        </section>
+        <section>
+          <h2>Privacy questions</h2>
+          <p>Emailing us shares your address and the information you include. We use correspondence to answer your request and retain it only as needed for follow-up or legal obligations. Contact us below for questions or requests concerning information we hold; avoid sending passwords, payment credentials or unrelated sensitive material.</p>
+        </section>
+        <footer>
+          <h2>Contact Aftercue</h2>
+          <p><a href="mailto:aftercue.reeltalk482@gmail.com">aftercue.reeltalk482@gmail.com</a></p>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>
